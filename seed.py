@@ -16,7 +16,7 @@ def main() -> None:
         CREATE TABLE orders (id TEXT PRIMARY KEY, customer_id TEXT, order_date TEXT, status TEXT);
         CREATE TABLE order_lines (order_id TEXT, item_id TEXT, qty INTEGER, unit_price REAL);
     """)
-    customers = [("C001", "Southern Pumping", "AU"), ("C002", "Hanoi Water Works", "VN"),
+    customers = [("C001", "Coastal Supply Co.", "AU"), ("C002", "Hanoi Water Works", "VN"),
                  ("C003", "Pacific Mining", "AU"), ("C004", "Delta Agro", "VN")]
     items = [("PMP-100", "Submersible pump 1HP", 420.0, 12, 10), ("FSW-20", "Float switch 20m", 35.0, 4, 25),
              ("PSW-5", "Pressure switch 5 bar", 58.0, 60, 20), ("CAP-40", "Capacitor 40uF", 9.5, 8, 50),
